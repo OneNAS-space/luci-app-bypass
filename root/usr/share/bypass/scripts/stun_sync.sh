@@ -1,8 +1,8 @@
 #!/bin/sh
 
 STUN_URLS="
-https://raw.githubusercontent.com/muink/rfc5780-stun-server/master/valid_hosts_rfc5780.txt
 https://gh-proxy.com/https://raw.githubusercontent.com/muink/rfc5780-stun-server/master/valid_hosts_rfc5780.txt
+https://raw.githubusercontent.com/muink/rfc5780-stun-server/master/valid_hosts_rfc5780.txt
 "
 STUN_DEFAULT="/usr/share/bypass/stun_servers.default.txt"
 STUN_CACHE="/tmp/stun_servers.txt"
