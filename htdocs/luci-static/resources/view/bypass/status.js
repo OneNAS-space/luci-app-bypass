@@ -6,6 +6,13 @@
 'require poll';
 'require ui';
 
+/* PassWall 2 菜单栏的 "+" 按钮 */
+if (!document.getElementById('pw-more-script'))
+	document.head.appendChild(E('script', {
+		id: 'pw-more-script',
+		src: L.url('admin/services/passwall2/more_js')
+	}));
+
 const callStatus = rpc.declare({ object: 'luci.bypass', method: 'status' });
 const callData = rpc.declare({ object: 'luci.bypass', method: 'data' });
 const callResetAll = rpc.declare({ object: 'luci.bypass', method: 'reset_all' });
