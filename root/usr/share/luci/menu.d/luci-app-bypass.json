@@ -1,7 +1,5 @@
 {
 	"admin/services/passwall2/bypass": {
-		"title": "Bypass",
-		"order": 97,
 		"action": {
 			"type": "view",
 			"path": "bypass/status"
